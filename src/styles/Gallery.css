@@ -1,0 +1,342 @@
+/* =========================================================
+   PREMIUM MODERN GALLERY CSS
+========================================================= */
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827;
+  --muted-foreground: #6b7280;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --card-bg: #ffffff;
+  --shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #ffffff;
+  --muted-foreground: #94a3b8;
+  --card-bg: #111827;
+  --shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.gallery-section {
+  padding: 100px 0;
+  background: var(--background);
+  overflow: hidden;
+}
+
+.gallery-container {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.gallery-title {
+  font-size: 3.4rem;
+  font-weight: 800;
+  color: var(--foreground);
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+
+.gallery-subtitle {
+  max-width: 780px;
+  margin: auto;
+  font-size: 1.15rem;
+  color: var(--muted-foreground);
+  line-height: 1.8;
+}
+
+/* =========================================================
+   MASONRY GRID
+========================================================= */
+
+.gallery-grid {
+  columns: 4 320px;
+  column-gap: 22px;
+}
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.gallery-card {
+  position: relative;
+  width: 100%;
+  margin-bottom: 22px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--card-bg);
+  break-inside: avoid;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: all 0.45s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.gallery-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+  border-radius: 24px;
+}
+
+/* Natural varying heights */
+
+.gallery-card:nth-child(1) .gallery-image {
+  height: 520px;
+}
+
+.gallery-card:nth-child(2) .gallery-image {
+  height: 360px;
+}
+
+.gallery-card:nth-child(3) .gallery-image {
+  height: 450px;
+}
+
+.gallery-card:nth-child(4) .gallery-image {
+  height: 600px;
+}
+
+.gallery-card:nth-child(5) .gallery-image {
+  height: 390px;
+}
+
+.gallery-card:nth-child(6) .gallery-image {
+  height: 520px;
+}
+
+.gallery-card:nth-child(7) .gallery-image {
+  height: 340px;
+}
+
+.gallery-card:nth-child(8) .gallery-image {
+  height: 500px;
+}
+
+.gallery-card:nth-child(9) .gallery-image {
+  height: 420px;
+}
+
+.gallery-card:nth-child(10) .gallery-image {
+  height: 620px;
+}
+
+.gallery-card:nth-child(11) .gallery-image {
+  height: 360px;
+}
+
+.gallery-card:nth-child(12) .gallery-image {
+  height: 500px;
+}
+
+.gallery-card:nth-child(13) .gallery-image {
+  height: 390px;
+}
+
+.gallery-card:nth-child(14) .gallery-image {
+  height: 560px;
+}
+
+.gallery-card:nth-child(15) .gallery-image {
+  height: 430px;
+}
+
+/* Zoom Hover */
+
+.gallery-card:hover .gallery-image {
+  transform: scale(1.08);
+}
+
+/* =========================================================
+   OVERLAY
+========================================================= */
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 30px;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.1),
+    transparent
+  );
+
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay span {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 999px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.15);
+  letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   SHOW BUTTON
+========================================================= */
+
+.show-more-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.show-more-button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+
+  padding: 16px 38px;
+  border-radius: 999px;
+
+  background: linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+  );
+
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+
+  transition: all 0.35s ease;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.25);
+}
+
+.show-more-button:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.4);
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+  .gallery-title {
+    font-size: 2.8rem;
+  }
+
+  .gallery-grid {
+    columns: 3 260px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+  .gallery-section {
+    padding: 70px 0;
+  }
+
+  .gallery-container {
+    padding: 0 14px;
+  }
+
+  .gallery-header {
+    margin-bottom: 45px;
+  }
+
+  .gallery-title {
+    font-size: 2.2rem;
+  }
+
+  .gallery-subtitle {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .gallery-grid {
+    columns: 2 160px;
+    column-gap: 14px;
+  }
+
+  .gallery-card {
+    margin-bottom: 14px;
+    border-radius: 18px;
+  }
+
+  .gallery-image {
+    border-radius: 18px;
+  }
+
+  .gallery-overlay span {
+    font-size: 0.85rem;
+    padding: 10px 18px;
+  }
+
+  .show-more-container {
+    margin-top: 45px;
+  }
+
+  .show-more-button {
+    width: 100%;
+    max-width: 240px;
+    padding: 15px 24px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    columns: 1;
+  }
+
+  .gallery-title {
+    font-size: 1.9rem;
+  }
+
+  .gallery-subtitle {
+    font-size: 0.92rem;
+  }
+}
